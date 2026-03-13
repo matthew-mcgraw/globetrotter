@@ -1,0 +1,5 @@
+*.tcx
+*.csv
+*json
+*tracks*
+*cesium*
